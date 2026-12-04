@@ -3,7 +3,7 @@ package lectures.lecture01;
 import java.util.Scanner;
 
 public class Example001 {
-    private static boolean shouldRun = true;
+    private static volatile boolean shouldRun = true;
 
     public static void main(String[] args) {
         Thread t = new Thread(new Runnable() {
